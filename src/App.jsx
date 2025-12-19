@@ -406,10 +406,9 @@ function MainSite() {
 
   return (
     <div className="w-full min-h-screen bg-white">
-      {/* Navbar */}
       <nav className="w-full border-b border-gray-200 bg-white">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          <div className="text-xl font-bold text-gray-900">Blogo.</div>
+          <div className="text-xl font-bold text-gray-900">Bri<span className="text-[#949494]">tlex</span></div>
           <div className="flex items-center gap-6">
             <a href="#" className="text-sm text-gray-600 hover:text-gray-900">
               {t.nav}
